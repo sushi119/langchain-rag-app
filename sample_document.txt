@@ -1,0 +1,69 @@
+# Sample Document for Testing
+
+## Introduction to LangChain
+
+LangChain is a framework for developing applications powered by language models. It enables applications that are context-aware and can reason about information.
+
+## Key Components
+
+### 1. Models
+LangChain supports various language models including OpenAI's GPT models, Anthropic's Claude, and open-source alternatives.
+
+### 2. Prompts
+Prompt templates help manage inputs to language models, making it easy to reuse and compose prompts.
+
+### 3. Chains
+Chains combine multiple components together. For example, a simple chain might take user input, format it with a prompt template, and pass it to a language model.
+
+### 4. Document Loaders
+LangChain provides utilities to load documents from various sources like PDFs, web pages, databases, and more.
+
+### 5. Vector Stores
+Vector stores enable semantic search by converting text to embeddings and storing them for efficient retrieval.
+
+## RAG (Retrieval Augmented Generation)
+
+RAG is a technique that combines retrieval of relevant documents with language model generation. This allows the model to answer questions based on specific documents rather than just its training data.
+
+### How RAG Works:
+1. Documents are split into chunks
+2. Chunks are converted to embeddings
+3. When a question is asked, relevant chunks are retrieved
+4. The chunks are provided as context to the language model
+5. The model generates an answer based on the retrieved context
+
+## Benefits of Using LangChain
+
+- **Composability**: Easily combine different components
+- **Flexibility**: Support for multiple LLMs and data sources
+- **Production Ready**: Built with production use cases in mind
+- **Active Community**: Large community and extensive documentation
+
+## Common Use Cases
+
+1. Question Answering over Documents
+2. Chatbots and Conversational AI
+3. Data Analysis and Insights
+4. Content Generation
+5. Code Understanding and Generation
+
+## Getting Started
+
+To start with LangChain:
+1. Install the package: `pip install langchain`
+2. Choose your LLM provider
+3. Set up your API keys
+4. Start building your application
+
+## Best Practices
+
+- Break complex tasks into smaller chains
+- Use appropriate chunk sizes for your use case
+- Monitor API costs and usage
+- Test with various types of questions
+- Implement error handling
+
+## Conclusion
+
+LangChain simplifies the development of LLM-powered applications by providing a robust framework with reusable components. Whether you're building a simple chatbot or a complex RAG system, LangChain provides the tools you need.
+
