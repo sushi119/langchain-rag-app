@@ -1,8 +1,8 @@
-# 🤖 AI-Powered Document Chatbot
+# AI-Powered Document Chatbot
 
-An intelligent chatbot that can answer both general questions and questions about your uploaded documents. Simply chat naturally or upload PDF/TXT files to get document-specific answers!
+An intelligent chatbot that can answer both general questions and questions about your uploaded documents. Simply chat naturally or upload PDF/TXT files to get document-specific answers.
 
-## ✨ What This App Does
+## What This App Does
 
 **🔀 Hybrid Intelligence:**
 - **General Chat**: Ask anything - math, coding help, explanations, general knowledge
@@ -32,19 +32,19 @@ An intelligent chatbot that can answer both general questions and questions abou
 ### Installation & Setup
 
 1. **Clone the repository:**
-```bash
+```
 git clone https://github.com/yourusername/langchain-rag-app.git
 cd langchain-rag-app
 ```
 
 2. **Set up your OpenAI API key:**
-```bash
+```
 # Create .env file
 echo "OPENAI_API_KEY=sk-your-actual-api-key-here" > .env
 ```
 
 3. **Install and run:**
-```bash
+```
 # Terminal 1 - Backend
 ./start_backend.sh
 
@@ -56,38 +56,6 @@ npm start
 
 4. **Open your browser:**
 Visit `http://localhost:3000` and start chatting!
-
-## 💡 How to Use
-
-### General Questions (No Upload Required)
-```
-You: What is 2+2?
-Bot: 2+2 equals 4. 💬 General
-
-You: Explain machine learning
-Bot: Machine learning is a subset of AI... 💬 General
-```
-
-### Document Questions (After Upload)
-```
-You: What does my document say about Python?
-Bot: According to your document, Python is... 📚 RAG (3 sources)
-
-You: Summarize this document
-Bot: This document discusses... 📚 RAG (5 sources)
-```
-
-### Mixed Conversation
-```
-You: What is Python? (general)
-Bot: Python is a programming language... 💬 General
-
-You: What does my document say about Python? (document)
-Bot: Your document mentions Python 3.10... 📚 RAG (2 sources)
-
-You: Can you explain that more simply? (general)
-Bot: Sure! Python 3.10 is... 💬 General
-```
 
 ## 🎯 Key Features
 
@@ -155,14 +123,8 @@ OPENAI_API_KEY=sk-your-actual-api-key-here
 - Ensure file is PDF or TXT format
 - Check file size (under 10MB recommended)
 
-### Getting Help
-- Check browser console for errors
-- Look at backend terminal for detailed error messages
-- Ensure all dependencies are installed correctly
 
-## 🎓 What You'll Learn
-
-This project demonstrates modern AI application development:
+## This project demonstrates modern AI application development:
 
 - **Retrieval Augmented Generation (RAG)**: Combining document search with AI
 - **Conversational AI**: Building chatbots with memory and context
@@ -194,76 +156,6 @@ This project demonstrates modern AI application development:
 4. **AI Generation**: Uses ChatGPT to generate natural responses
 5. **Response Formatting**: Returns answer with source citations
 
-## 🚀 Deployment Options
-
-### Local Development
-- Perfect for learning and testing
-- No deployment required
-- Full control over environment
-
-### Cloud Deployment
-- **Heroku**: Easy deployment with Procfile
-- **Railway**: Simple container deployment
-- **AWS/GCP**: Scalable production deployment
-- **Docker**: Containerized deployment option
-
-## 📊 Performance & Costs
-
-### Response Times
-- **General questions**: ~2-3 seconds
-- **Document questions**: ~3-5 seconds (includes search time)
-- **Large documents**: ~5-10 seconds (processing time)
-
-### API Costs (Approximate)
-- **General chat**: $0.002 per question
-- **Document search**: $0.005 per question
-- **Monthly usage**: $5-20 for moderate usage
-
-## 🔒 Security & Privacy
-
-- **API Key Protection**: Never commit your OpenAI key to git
-- **Local Processing**: Documents processed on your machine
-- **No Data Storage**: Conversations not permanently stored
-- **Secure Communication**: HTTPS recommended for production
-
-## 📈 Future Enhancements
-
-### Planned Features
-- **Multi-language Support**: Process documents in different languages
-- **Advanced Search**: Boolean queries and filters
-- **Document Comparison**: Compare multiple documents
-- **Export Features**: Save conversations and summaries
-- **User Authentication**: Multi-user support
-- **API Endpoints**: External integration capabilities
-
-### Advanced Integrations
-- **Slack Bot**: Chat directly in Slack
-- **Discord Bot**: Gaming community integration
-- **WhatsApp**: Mobile messaging support
-- **Email Processing**: Automatic document extraction
-
-## 🤝 Contributing
-
-This is an open-source learning project. Feel free to:
-- Fork the repository
-- Submit issues and feature requests
-- Create pull requests with improvements
-- Share your own implementations
-
-## 📄 License
-
-MIT License - Feel free to use this project for learning, portfolios, or commercial applications.
-
-## 🙏 Acknowledgments
-
-- **LangChain**: For the amazing AI framework
-- **OpenAI**: For providing powerful language models
-- **React Community**: For excellent documentation and tools
-- **Open Source**: For making AI accessible to everyone
-
----
-
-**Ready to build your own AI chatbot?** 🚀
 
 Clone this repository, add your OpenAI API key, and start chatting with your documents!
 
